@@ -3,7 +3,7 @@
 
 package:
   name: r-antiword
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7bf94162228c0328d7972f61bf18a25661998e10b3aecc96e4bc31fba2db2328
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
